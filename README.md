@@ -4,6 +4,12 @@
 
 The project compares **BART** and **T5** to analyze summary quality, semantic similarity, and factual consistency across different knowledge domains.
 
+## Live Application
+
+**Try FALCON online:** [Launch FALCON](https://falcon-nlp-summarization-d2sute9hhcqskdzfocwk6h.streamlit.app/)
+
+The application is publicly accessible through a web browser on desktop and mobile devices.
+
 ## Project Overview
 
 Abstractive summarization generates concise summaries of lengthy documents while preserving their essential information and meaning. However, evaluating generated summaries solely through text similarity does not guarantee factual correctness.
@@ -78,7 +84,9 @@ FALCON-NLP-Summarization/
 └── .gitignore
 ```
 
-## Installation and Setup
+## Installation and Local Setup
+
+To run FALCON on your local machine, follow these steps.
 
 ### 1. Clone the Repository
 
@@ -118,7 +126,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The application will be available locally at:
+When running locally, the application will be available at:
 
 `http://localhost:8501`
 
