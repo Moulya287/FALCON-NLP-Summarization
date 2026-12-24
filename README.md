@@ -2,13 +2,13 @@
 
 **FALCON (Factuality-Aware Localized Comparison of NLP Evaluation Metrics for Abstractive Summarization)** is a Streamlit-based framework designed to evaluate and compare abstractive text summarization models using multiple evaluation metrics, including ROUGE, BERTScore, and Natural Language Inference (NLI)-based factuality assessment.
 
-The project compares **BART** and **T5** to examine summary quality, semantic similarity, and factual consistency across different knowledge domains.
+The project compares **BART** and **T5** to analyze summary quality, semantic similarity, and factual consistency across different knowledge domains.
 
 ## Project Overview
 
-Abstractive summarization generates concise summaries of lengthy documents while preserving their important information and meaning. However, evaluating generated summaries based only on text similarity does not guarantee factual correctness.
+Abstractive summarization generates concise summaries of lengthy documents while preserving their essential information and meaning. However, evaluating generated summaries solely through text similarity does not guarantee factual correctness.
 
-FALCON addresses this limitation by combining traditional evaluation metrics with factuality assessment and claim-level evidence analysis.
+FALCON addresses this limitation by combining traditional evaluation metrics with factuality assessment and claim-level evidence analysis, providing a more comprehensive approach to summarization evaluation.
 
 ## Key Features
 
@@ -16,15 +16,15 @@ FALCON addresses this limitation by combining traditional evaluation metrics wit
 - **ROUGE Evaluation:** Measures lexical overlap using ROUGE-1, ROUGE-2, and ROUGE-L.
 - **BERTScore Evaluation:** Evaluates semantic similarity using Precision, Recall, and F1-score.
 - **Factuality Assessment:** Uses Natural Language Inference (NLI) to identify supported, unsupported, and contradictory claims.
-- **Claim-Level Evidence Analysis:** Examines factual claims against the source text and provides supporting evidence.
-- **Interactive Dashboard:** Provides a Streamlit interface to generate and compare summaries and evaluation results.
+- **Claim-Level Evidence Analysis:** Examines factual claims against the source document and identifies supporting evidence.
+- **Interactive Dashboard:** Provides a Streamlit interface to generate summaries and compare evaluation results.
 
 ## Models Used
 
 | Model | Pretrained Model |
 |---|---|
-| BART | facebook/bart-large-cnn |
-| T5 | t5-small |
+| BART | `facebook/bart-large-cnn` |
+| T5 | `t5-small` |
 
 ## Evaluation Metrics
 
@@ -33,14 +33,14 @@ FALCON addresses this limitation by combining traditional evaluation metrics wit
 | ROUGE-1 | Measures unigram overlap |
 | ROUGE-2 | Measures bigram overlap |
 | ROUGE-L | Measures longest common subsequence |
-| BERTScore Precision | Measures semantic relevance of generated tokens |
+| BERTScore Precision | Measures semantic relevance |
 | BERTScore Recall | Measures semantic coverage |
 | BERTScore F1 | Measures balanced semantic similarity |
-| NLI Factuality | Evaluates factual consistency between source and summary |
+| NLI Factuality | Evaluates factual consistency between the source document and generated summary |
 
 ## Knowledge Domains
 
-The framework evaluates summarization across the following domains:
+FALCON evaluates summarization across five knowledge domains:
 
 - Healthcare and AI
 - Climate Change
@@ -51,11 +51,11 @@ The framework evaluates summarization across the following domains:
 ## Technology Stack
 
 - **Programming Language:** Python
-- **Frontend / Dashboard:** Streamlit
+- **Frontend and Dashboard:** Streamlit
 - **Deep Learning:** Hugging Face Transformers
 - **Summarization Models:** BART and T5
-- **Evaluation:** ROUGE, BERTScore, Natural Language Inference
-- **Libraries:** PyTorch, Scikit-learn and supporting NLP libraries
+- **Evaluation Techniques:** ROUGE, BERTScore, and Natural Language Inference
+- **Libraries:** PyTorch, Scikit-learn, and supporting NLP libraries
 
 ## Project Structure
 
@@ -80,45 +80,45 @@ FALCON-NLP-Summarization/
 
 ## Installation and Setup
 
-**1. Clone the repository**
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Moulya287/FALCON-NLP-Summarization.git
 ```
 
-**2. Navigate to the project directory**
+### 2. Navigate to the Project Directory
 
 ```bash
 cd FALCON-NLP-Summarization
 ```
 
-**3. Create a virtual environment**
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-**4. Activate the virtual environment**
+### 4. Activate the Virtual Environment
 
-Windows:
+**Windows:**
 
 ```bash
 venv\Scripts\activate
 ```
 
-**5. Install dependencies**
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**6. Run the Streamlit application**
+### 6. Run the Streamlit Application
 
 ```bash
 streamlit run app.py
 ```
 
-The application will be accessible at:
+The application will be available locally at:
 
 `http://localhost:8501`
 
@@ -130,7 +130,7 @@ The framework compares BART and T5 across multiple knowledge domains to analyze 
 
 ## Conclusion
 
-FALCON demonstrates a multi-dimensional approach to evaluating abstractive summarization by integrating lexical, semantic, and factuality-based evaluation techniques within an interactive framework.
+FALCON demonstrates a multidimensional approach to evaluating abstractive summarization by integrating lexical, semantic, and factuality-based evaluation techniques within an interactive framework.
 
 By combining ROUGE, BERTScore, and NLI-based factuality assessment, the project aims to provide a more comprehensive understanding of summarization model performance.
 
@@ -138,4 +138,6 @@ By combining ROUGE, BERTScore, and NLI-based factuality assessment, the project 
 
 **Project:** FALCON – Factuality-Aware Localized Comparison of NLP Evaluation Metrics for Abstractive Summarization
 
-**Repository:** [FALCON-NLP-Summarization](https://github.com/Moulya287/FALCON-NLP-Summarization)
+**GitHub Repository:** [FALCON-NLP-Summarization](https://github.com/Moulya287/FALCON-NLP-Summarization)
+
+**Live Application:** [Launch FALCON](https://falcon-nlp-summarization-d2sute9hhcqskdzfocwk6h.streamlit.app/)
