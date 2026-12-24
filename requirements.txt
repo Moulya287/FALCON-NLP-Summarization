@@ -1,0 +1,8 @@
+streamlit
+transformers
+torch
+sentencepiece
+accelerate
+rouge-score
+bert-score
+scikit-learn
